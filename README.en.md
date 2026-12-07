@@ -6,9 +6,9 @@
 
 **A Codex-style model and reasoning-effort control with 8 dedicated chibi runner animation themes, built directly into DeepSeek Harness.**
 
-[中文说明](README.md) · [GitHub Repository](https://github.com/xihucuyudaichi/dsh-reasoning-effort) · [Original Upstream Project](https://github.com/HanaAyane/dsh-reasoning-effort) · [Report an issue](https://github.com/xihucuyudaichi/dsh-reasoning-effort/issues)
+[中文说明](README.md) · [GitHub Repository](https://github.com/Lafivibe/dsh-reasoning-effort) · [Original Upstream Project](https://github.com/HanaAyane/dsh-reasoning-effort) · [Report an issue](https://github.com/Lafivibe/dsh-reasoning-effort/issues)
 
-[![main](https://img.shields.io/badge/branch-main-6f83ff?style=flat-square)](https://github.com/xihucuyudaichi/dsh-reasoning-effort/tree/main)
+[![main](https://img.shields.io/badge/branch-main-6f83ff?style=flat-square)](https://github.com/Lafivibe/dsh-reasoning-effort/tree/main)
 [![DSH 0.1.0-rc.6](https://img.shields.io/badge/DSH-0.1.0--rc.6-8b5cf6?style=flat-square)](https://github.com/deepseek-ai/deepseek-harness)
 [![MIT License](https://img.shields.io/badge/license-MIT-536990?style=flat-square)](LICENSE)
 
@@ -58,7 +58,7 @@ Send this instruction to any DSH Agent:
 Install dsh-reasoning-effort for the DeepSeek Harness web profile.
 
 Run only these two commands and do not change any other profile:
-dsh plugin --profile web add github:xihucuyudaichi/dsh-reasoning-effort#main
+dsh plugin --profile web add github:Lafivibe/dsh-reasoning-effort#main
 dsh --profile web --dump-config
 
 Confirm that dsh-reasoning-effort appears in the output, then report the result.
@@ -68,7 +68,7 @@ Remind me to restart the DSH Web Host manually after installation.
 ### Option 2: Manual Installation
 
 ```powershell
-dsh plugin --profile web add github:xihucuyudaichi/dsh-reasoning-effort#main
+dsh plugin --profile web add github:Lafivibe/dsh-reasoning-effort#main
 dsh --profile web --dump-config
 ```
 
@@ -117,5 +117,5 @@ pnpm run check
 
 [MIT License](LICENSE)
 
-- **Maintainer**: xihucuyudaichi
+- **Maintainer**: Lafivibe
 - **Upstream Project**: [HanaAyane/dsh-reasoning-effort](https://github.com/HanaAyane/dsh-reasoning-effort)

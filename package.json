@@ -14,14 +14,14 @@
     "ui",
     "cordis"
   ],
-  "author": "xihucuyudaichi (Upstream: HanaAyane)",
+  "author": "Lafivibe (Upstream: HanaAyane)",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/xihucuyudaichi/dsh-reasoning-effort.git"
+    "url": "git+https://github.com/Lafivibe/dsh-reasoning-effort.git"
   },
-  "homepage": "https://github.com/xihucuyudaichi/dsh-reasoning-effort#readme",
+  "homepage": "https://github.com/Lafivibe/dsh-reasoning-effort#readme",
   "bugs": {
-    "url": "https://github.com/xihucuyudaichi/dsh-reasoning-effort/issues"
+    "url": "https://github.com/Lafivibe/dsh-reasoning-effort/issues"
   },
   "engines": {
     "node": ">=22.19"

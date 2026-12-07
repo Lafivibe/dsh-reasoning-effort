@@ -6,9 +6,9 @@
 
 **把 Codex 风格的“模型 + 推理强度”滑块控件与 8 大主流大模型 Q 版奔跑小人主题带进 DeepSeek Harness。**
 
-[English](README.en.md) · [项目源码 (GitHub)](https://github.com/xihucuyudaichi/dsh-reasoning-effort) · [原作者项目致谢](https://github.com/HanaAyane/dsh-reasoning-effort) · [反馈问题](https://github.com/xihucuyudaichi/dsh-reasoning-effort/issues)
+[English](README.en.md) · [项目源码 (GitHub)](https://github.com/Lafivibe/dsh-reasoning-effort) · [原作者项目致谢](https://github.com/HanaAyane/dsh-reasoning-effort) · [反馈问题](https://github.com/Lafivibe/dsh-reasoning-effort/issues)
 
-[![main](https://img.shields.io/badge/branch-main-6f83ff?style=flat-square)](https://github.com/xihucuyudaichi/dsh-reasoning-effort/tree/main)
+[![main](https://img.shields.io/badge/branch-main-6f83ff?style=flat-square)](https://github.com/Lafivibe/dsh-reasoning-effort/tree/main)
 [![DSH 0.1.0-rc.6](https://img.shields.io/badge/DSH-0.1.0--rc.6-8b5cf6?style=flat-square)](https://github.com/deepseek-ai/deepseek-harness)
 [![MIT License](https://img.shields.io/badge/license-MIT-536990?style=flat-square)](LICENSE)
 
@@ -68,7 +68,7 @@
 请为 DeepSeek Harness 的 web Profile 安装 dsh-reasoning-effort 插件。
 
 只执行下面两条命令，不要修改其他 Profile：
-dsh plugin --profile web add github:xihucuyudaichi/dsh-reasoning-effort#main
+dsh plugin --profile web add github:Lafivibe/dsh-reasoning-effort#main
 dsh --profile web --dump-config
 
 确认输出中出现 dsh-reasoning-effort 后告诉我安装结果。
@@ -80,7 +80,7 @@ dsh --profile web --dump-config
 打开 PowerShell / Terminal 执行：
 
 ```powershell
-dsh plugin --profile web add github:xihucuyudaichi/dsh-reasoning-effort#main
+dsh plugin --profile web add github:Lafivibe/dsh-reasoning-effort#main
 dsh --profile web --dump-config
 ```
 
@@ -152,5 +152,5 @@ pnpm run check
 
 [MIT License](LICENSE)
 
-- **本项目维护者**：xihucuyudaichi
+- **本项目维护者**：Lafivibe
 - **上游原项目**：[HanaAyane/dsh-reasoning-effort](https://github.com/HanaAyane/dsh-reasoning-effort)
